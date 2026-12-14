@@ -47,11 +47,15 @@ Each row has two parts:
 
 ## Writing the row
 
-Pipe the note to the script. It stamps today's date, creates the file with its header when missing,
-escapes table characters, and appends:
+Pipe the note to `add-note.sh`, which sits next to this file. Use this skill's base directory
+(shown when the skill loads) as `SKILL_DIR`, so it works whether the skill is installed under
+`~/.claude/skills/nts` or by a plugin. On Windows run it through Git Bash, the same shell the Bash
+tool uses. The script stamps today's date, creates the file with its header when missing, escapes
+table characters, and appends:
 
 ```bash
-~/.claude/skills/nts/add-note.sh TODO <<'NTS'
+SKILL_DIR="<this skill's base directory>"
+bash "$SKILL_DIR/add-note.sh" TODO <<'NTS'
 One-line note
 Details, as one or more lines.
 NTS
