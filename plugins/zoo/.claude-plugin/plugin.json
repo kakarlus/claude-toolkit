@@ -1,0 +1,8 @@
+{
+  "name": "zoo",
+  "version": "0.1.0",
+  "description": "Instant /zoo: prints a screen-tall ASCII zoo animal from a hook, no model turn, to push the chat history off screen.",
+  "author": {
+    "name": "Carlos de Villa"
+  }
+}

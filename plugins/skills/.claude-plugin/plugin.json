@@ -1,0 +1,6 @@
+{
+  "name": "skills",
+  "version": "0.1.0",
+  "description": "Personal slash-command skills: /ats, /imstupid, /nts, /ss.",
+  "author": { "name": "Carlos de Villa" }
+}
