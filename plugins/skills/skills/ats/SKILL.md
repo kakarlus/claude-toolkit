@@ -35,6 +35,9 @@ The same subject again in this session updates the page already published, at th
   not run. A state that could not be captured appears as "not captured", with the reason.
 - **Colour means the same thing everywhere.** Red for worse or removed, green for better or held,
   amber for borderline. Anything else coloured gets a legend entry.
+- **Full browser width.** The page fills the window, whatever its size: no `max-width` on the page
+  wrapper, only a side gutter (about 1rem on a phone, 2rem on desktop). Pictures, charts, diagrams
+  and tables stretch with it. Running text alone keeps a readable measure (about 46rem).
 - **Provenance last.** A closing section names the commit or branch, the dates and time windows,
   the environment, how each number was measured, and what the page does not cover.
 
@@ -70,6 +73,10 @@ from the branch.
 - **A change that plays out in time** (load, ad fill, open, hover) is shot phase by phase and laid
   out as a filmstrip, left to right, the Before strip above the After strip, one pair per viewport.
   Caption each frame with its phase and its measured values.
+- **Show screenshots as large as the window allows.** Desktop pairs sit side by side, each taking
+  half the full width, and stack below about 60rem. Phone shots go up to 32rem wide each. Clicking
+  any screenshot opens it at full size in a dialog on the page. Capture at `deviceScaleFactor: 2`,
+  so an enlarged shot stays sharp.
 - **How this was captured**: list anything held, blocked or forced to get a shot.
 
 Screenshots are published as supporting files beside the page. Done when every outlined element
